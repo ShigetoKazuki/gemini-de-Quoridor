@@ -1,0 +1,5 @@
+{
+  "name": "Quoridor Shared",
+  "description": "A strategic board game for 2 or 4 players on a single device. Navigate your pawn to the opposite side while placing walls to hinder your opponents.",
+  "requestFramePermissions": []
+}
